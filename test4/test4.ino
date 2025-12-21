@@ -64,7 +64,7 @@ const char* htmlHomePage PROGMEM = R"=====(
   <button class="btn off" onclick="fetch('/led?state=off')">LED OFF</button>
 </body>
 </html>
-)=====";
+)";
 
 void setup() {
   WRITE_PERI_REG(RTC_CNTL_BROWN_OUT_REG, 0);
