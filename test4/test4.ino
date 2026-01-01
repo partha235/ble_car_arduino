@@ -42,7 +42,7 @@ static const char* _STREAM_PART = "Content-Type: image/jpeg\r\nContent-Length: %
   #define LED_GPIO_NUM   4
 #endif
 
-const char* htmlHomePage PROGMEM = R"=====(
+const char* htmlHomePage PROGMEM = R"(
 <!DOCTYPE html>
 <html>
 <head>
